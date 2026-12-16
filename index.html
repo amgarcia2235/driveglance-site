@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>DriveGlance: drive health at a glance for Mac</title>
+<meta name="description" content="DriveGlance turns your Mac drives&#x27; health data into one verdict, Good, Caution or Bad, with history and failure-date projections.">
+<link rel="canonical" href="https://amgarcia2235.github.io/driveglance-site/">
+<meta property="og:title" content="DriveGlance: drive health at a glance for Mac">
+<meta property="og:description" content="DriveGlance turns your Mac drives&#x27; health data into one verdict, Good, Caution or Bad, with history and failure-date projections.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://amgarcia2235.github.io/driveglance-site/icon-256.png">
+<link rel="icon" href="favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="in">
+<a class="brand" href="./"><img src="favicon-32.png" alt="" width="30" height="30">DriveGlance</a>
+<nav><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+<main id="main">
+
+<section class="hero">
+<div>
+<h1>Know a drive's health at a glance.</h1>
+<p class="lead">DriveGlance reads the health data your Mac's drives report and turns it into one plain verdict: Good, Caution or Bad. It shows the counters that matter first, keeps a history, and estimates when a value will cross its limit.</p>
+<a class="badge" href="https://apps.apple.com/app/id6847910686">Download on the Mac App Store</a>
+</div>
+<img src="icon-256.png" alt="DriveGlance app icon" width="180" height="180">
+</section>
+
+<div class="grid">
+<div class="card"><h3>One verdict per drive</h3><p><span class="v g">GOOD</span> <span class="v c">CAUTION</span> <span class="v b">BAD</span><br>A banner at the top of each drive says what to do: nothing, keep an eye on it, or replace it and back up now.</p></div>
+<div class="card"><h3>The counters that matter, first</h3><p>Critical warnings, media errors, spare capacity left and wear used sit right under the verdict. Anything flagged is drawn first and in color.</p></div>
+<div class="card"><h3>History and projections</h3><p>Every check is logged on your Mac. Once there's enough history, DriveGlance fits a trend and estimates the date a value would reach its limit.</p></div>
+<div class="card"><h3>Built for the bench</h3><p>Worst drive first in the sidebar, a fleet count at the top, a menu bar summary, and a one-click text summary to paste into a ticket.</p></div>
+</div>
+
+<h2>What it reads</h2>
+<p>On the Mac App Store edition, DriveGlance reads the NVMe health log (the same data <code>smartctl</code> calls the SMART/Health Information log) from NVMe drives, which includes the internal drive of every Mac with Apple silicon. It reads the log only; it never writes to a drive or sends it commands. For drives that don't offer that log to apps (most USB and SATA drives), it shows the model, serial number, firmware and capacity, with health marked Unknown.</p>
+
+<h2>Private by design</h2>
+<p>No account, no ads, no analytics and no network connections. Readings and history stay on your Mac. <a href="privacy.html">Read the privacy policy</a>.</p>
+
+</main>
+<footer><div class="in">DriveGlance for Mac · <a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a> · Questions: <a href="https://github.com/amgarcia2235/driveglance-site/issues">GitHub issues</a></div></footer>
+</body>
+</html>

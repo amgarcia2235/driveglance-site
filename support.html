@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>DriveGlance Support</title>
+<meta name="description" content="Help for DriveGlance on Mac: what the verdicts mean, why a drive shows Unknown, projections, notifications and contact.">
+<link rel="canonical" href="https://amgarcia2235.github.io/driveglance-site/support.html">
+<meta property="og:title" content="DriveGlance Support">
+<meta property="og:description" content="Help for DriveGlance on Mac: what the verdicts mean, why a drive shows Unknown, projections, notifications and contact.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://amgarcia2235.github.io/driveglance-site/icon-256.png">
+<link rel="icon" href="favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="in">
+<a class="brand" href="./"><img src="favicon-32.png" alt="" width="30" height="30">DriveGlance</a>
+<nav><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav>
+</div></header>
+<main id="main">
+
+<h1>Support</h1>
+<p class="lead">Help for DriveGlance on Mac. Most answers are on this page.</p>
+
+<h2>What the verdicts mean</h2>
+<ul>
+<li><span class="v b">BAD</span> <strong>Replace this drive.</strong> The drive reports a critical warning (spare capacity below its limit, reliability degraded, read-only mode, or a volatile memory backup failure), spare capacity has dropped below its threshold, or its SMART self-assessment failed. Back up now.</li>
+<li><span class="v c">CAUTION</span> <strong>Watch this drive.</strong> Something is wearing or going wrong but hasn't crossed a limit: media errors, wear used at 90% or more, spare capacity close to its threshold, or the temperature warning. Make sure the backup is current and check again soon.</li>
+<li><span class="v g">GOOD</span> <strong>Healthy.</strong> Nothing in the drive's health data is out of line.</li>
+<li><strong>Unknown</strong> means the drive doesn't make health data available to apps. It doesn't mean something is wrong.</li>
+</ul>
+
+<h2>Why does my external drive say Unknown?</h2>
+<p>Apps on the Mac App Store run in a sandbox. In it, DriveGlance can read health data from NVMe drives that offer it to macOS, which includes the internal drive of every Mac with Apple silicon. Most USB enclosures and SATA drives don't pass that data through, so DriveGlance shows their model, serial number, firmware and capacity, with health Unknown.</p>
+
+<h2>What is the health percentage?</h2>
+<p>For NVMe drives it's 100% minus the wear the drive reports as used. A drive can be past 100% wear and still work, but its rated endurance is spent, so plan its replacement.</p>
+
+<h2>When does the projection appear?</h2>
+<p>DriveGlance needs at least three readings spread over at least 24 hours before it fits a trend. It checks drives every 30 minutes by default (Settings > Check drives every) and records a reading at most every 30 minutes, or right away when a verdict or an error count changes. Projections are estimates from your drive's own history, not a promise from the manufacturer.</p>
+
+<h2>Notifications</h2>
+<p>DriveGlance notifies you when a drive's verdict gets worse, for example from Good to Caution. If you don't get them, check System Settings > Notifications > DriveGlance, and "Notify when a drive's health gets worse" in DriveGlance's Settings.</p>
+
+<h2>Copying a summary into a ticket</h2>
+<p>Select a drive and click Copy Summary for a one-line verdict with the key counters, or Copy Report for the full details. Copy All Summaries in the toolbar copies one line per drive. Paste them wherever you keep notes.</p>
+
+<h2>Trying it without a failing drive</h2>
+<p>Turn on "Show demo drives instead of real ones" in Settings to see four sample drives, one for each verdict. They're simulated and don't touch your real drives or their history.</p>
+
+<h2>Clearing the history</h2>
+<p>In Settings, click Clear History… to delete every logged reading. Show in Finder, next to History file, shows where it's kept. Deleting the app also removes it.</p>
+
+<h2>What it doesn't do</h2>
+<p>DriveGlance doesn't repair drives, recover files, benchmark speed or run self-tests, and it doesn't back anything up. When a drive is marked Bad, copy your data off it first.</p>
+
+<h2>Get in touch</h2>
+<p>Open an issue at <a href="https://github.com/amgarcia2235/driveglance-site/issues">github.com/amgarcia2235/driveglance-site/issues</a>. We reply within 48 hours. Issues are public, so leave out serial numbers you'd rather keep private; the drive model and your macOS version are enough to start.</p>
+
+</main>
+<footer><div class="in">DriveGlance for Mac · <a href="support.html">Support</a> · <a href="privacy.html">Privacy Policy</a> · Questions: <a href="https://github.com/amgarcia2235/driveglance-site/issues">GitHub issues</a></div></footer>
+</body>
+</html>
